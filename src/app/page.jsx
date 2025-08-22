@@ -49,12 +49,12 @@ function Page() {
 
   console.log(movies);
   return (
-    <div className="min-h-screen bg-gray-100 p-10">
-      <h1 className="text-4xl font-bold text-center text-gray-800 mb-10">
+    <div className="min-h-screen bg-blue-900 p-10">
+      <h1 className="text-4xl font-bold text-center text-indigo-400 mb-10">
         🎬 Movie Tier List
       </h1>
 
-      <div className="flex flex-col md:flex-row justify-center items-center gap-5 mb-10">
+      <div className="flex flex-col md:flex-row justify-center text-blue-300 items-center gap-5 mb-10">
         <div className="flex flex-col md:flex-row gap-5 w-full max-w-3xl">
           <Input
             placeholder="Movie Name"
@@ -83,7 +83,7 @@ function Page() {
               </option>
             ))}
           </select>
-          <Button onClick={addMovie} className="h-10">
+          <Button onClick={addMovie} className="text-blue-300 h-10">
             ADD
           </Button>
         </div>
@@ -92,7 +92,7 @@ function Page() {
       <div className="max-w-6xl mx-auto space-y-10">
         {tiers.map((tier) => (
           <div key={tier}>
-            <h2 className="text-2xl font-semibold text-gray-700 mb-4">
+            <h2 className="text-2xl underline border-b-1 font-semibold text-blue-400 mb-4">
               {tier} Tier
             </h2>
             <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
@@ -101,7 +101,7 @@ function Page() {
                 .map((movie) => (
                   <div
                     key={movie.id}
-                    className="bg-white rounded-lg shadow-md overflow-hidden border border-gray-200"
+                    className="bg-blue-300 rounded-lg shadow-md overflow-hidden border border-gray-200"
                   >
                     <img
                       src={movie.img}
